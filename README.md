@@ -1,7 +1,8 @@
 # Hi there, I'm proshkin2019 👋
 ### Low-Level Hackintosh Engineering (Since 2010)
 
-![The Eras of Hackintosh](THE%20ERAS%20OF%20HACKINTOSH.jpg)
+<img width="2688" height="1512" alt="2" src="https://github.com/user-attachments/assets/ee88a161-537a-4be7-923b-04952d4c46bb" />
+
 
 ---
 
