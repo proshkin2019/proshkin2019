@@ -22,3 +22,8 @@ Hackintosh didn't die—it just stopped being a one-click shortcut and became a 
 
 ### Toolbox & Focus Areas
 `macOS Internals` · `OpenCore / ACPI` · `dyld / Mach-O` · `a2x Runtime` · `Metal & RenderBox` · `AI-assisted Debugging`
+
+---
+
+### Still Here, Still Booting ⚡
+I sleep whenever my AI agents hit their rate limits. [PayPal](https://www.paypal.com/paypalme/JaroslavProhorihhin)
